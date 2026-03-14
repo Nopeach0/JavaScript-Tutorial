@@ -14,7 +14,7 @@ exampleButton.addEventListener("click", runExample);
 exerciseButton.addEventListener("click", runExercise);
 
 /* runExample function: all code inside of the curly braces will run when 'Run example' button is clicked*/
-function runExample(){
+function runExample() {
     console.log("Running example...");
 
     /* Get required element references */
@@ -42,10 +42,18 @@ function runExample(){
 }
 
 /* runExample function: all code inside of the curly braces will run when 'Run exercise' button is clicked*/
-function runExercise(){
+function runExercise() {
     console.log("Running exercise...");
     /* WRITE YOUR CODE FOR THE EXERCISE HERE: */
-    
+    const favoriteColor = document.getElementById("favourite-colour");
+    const favoriteAnimal = document.getElementById("favourite-animal");
+    const favoriteAdjective = document.getElementById("favourite-adjective");
+
+    const displayExcercise = document.getElementById("display-exercise");
+
+    const message = `The ${favoriteAdjective.value} ${favoriteColor.value} ${favoriteAnimal.value}`;
+
+    displayExcercise.innerText = message;
 
 
 }

@@ -15,7 +15,7 @@ exerciseButton.addEventListener("click", runExercise);
 
 
 /* runExample function: all code inside of the curly braces will run when 'Run example' button is clicked*/
-function runExample(){
+function runExample() {
     console.log("Running example...");
 
     const people = [
@@ -55,21 +55,37 @@ function runExample(){
 
 
 /* runExample function: all code inside of the curly braces will run when 'Run exercise' button is clicked*/
-function runExercise(){
+function runExercise() {
     console.log("Running exercise...");
-    
+
     /*  You will need to reformat the data from these two arrays so that they 
         are made into a single array of three JSObjects. Each JSObject should have
         a language and description property. Once
     */
-    const languages = ["HTML","CSS","JavaScript"];
-    const descriptions = [
-        "HTML, in full hypertext markup language, a formatting system for displaying material retrieved over the Internet. Each retrieval unit is known as a Web page (from World Wide Web), and such pages frequently contain hypertext links that allow related pages to be retrieved.",
-        "Cascading Style Sheets is a style sheet language used for describing the presentation of a document written in a markup language such as HTML. CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.",
-        "JavaScript (often shortened to JS) is a lightweight, interpreted, object-oriented language with first-class functions, and is best known as the scripting language for Web pages, but it's used in many non-browser environments as well."
+
+    const programmingLanaguges = [
+        {
+            langauge: "HTML",
+            description: "HTML, in full hypertext markup language, a formatting system for displaying material retrieved over the Internet.Each retrieval unit is known as a Web page(from World Wide Web), and such pages frequently contain hypertext links that allow related pages to be retrieved."
+        },
+        {
+            langauge: "CSS",
+            description: "Cascading Style Sheets is a style sheet language used for describing the presentation of a document written in a markup language such as HTML. CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript."
+        },
+        {
+            langauge: "JavaScript",
+            description: "JavaScript (often shortened to JS) is a lightweight, interpreted, object-oriented language with first-class functions, and is best known as the scripting language for Web pages, but it's used in many non-browser environments as well."
+        }
     ];
 
     /* WRITE YOUR CODE FOR THE EXERCISE HERE: */
+    const displayExcercise = document.getElementById("displayExercise");
+    for (let i = 0; i < programmingLanaguges.length; i++) {
+        displayExcercise.innerHTML += `
+        <h4>${programmingLanaguges[i].langauge}</h4>
+        <p>${programmingLanaguges[i].description}</p>
+        `;
+    }
 
 
 }
